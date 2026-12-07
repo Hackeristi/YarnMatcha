@@ -1,0 +1,3898 @@
+YM-0001 | user_supplied
+
+I would like to crochet a lightweight, breathable skirt for spring. I have very sensitive skin, so I’m looking for soft, non-itchy yarn that drapes nicely and won't lose its shape. I’m a beginner. My budget for the yarn and materials is around 200 PLN, though I can stretch it up to 300 PLN for higher-quality yarn.
+
+Expected parameters:
+{
+  "project_type": "skirt",
+  "technique": "crochet",
+  "skill_level": "beginner",
+  "seasons": [
+    "spring"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": 200,
+  "budget_max_pln": 300,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": null,
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": true,
+  "reference_yarn": null
+}
+
+Notes: Budget includes yarn and materials; 200 PLN is approximate, 300 PLN is the stated upper limit.
+
+***
+
+YM-0002 | user_supplied
+
+I would like to knit a sweater, ideally using wool of any type or alpaca. A blend would also work. I expect I’ll need about 11 balls of yarn, with a yardage of approximately 100 meters per 50 grams. I have a budget of around 250 PLN.
+
+Expected parameters:
+{
+  "project_type": "sweater",
+  "technique": "knitting",
+  "skill_level": null,
+  "seasons": null,
+  "budget_min_pln": null,
+  "budget_target_pln": 250,
+  "budget_max_pln": null,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 200,
+  "yardage_max_m_per_100g": 200,
+  "total_yarn_weight_g": null,
+  "skein_count_min": 11,
+  "skein_count_max": 11,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "wool",
+    "alpaca"
+  ],
+  "only_100_percent_selected_fiber": false,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0003 | user_supplied
+
+I would like to make a blouse or top for the summer. I have a budget of around 100 PLN. I want it to be breathable and made from cotton, linen, viscose, bamboo, or a blend of these. No synthetic materials, please. The yarn should have a yardage of approximately 150 meters per 100 grams.
+
+Expected parameters:
+{
+  "project_type": "top",
+  "technique": null,
+  "skill_level": null,
+  "seasons": [
+    "summer"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": 100,
+  "budget_max_pln": null,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 150,
+  "yardage_max_m_per_100g": 150,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "cotton",
+    "linen",
+    "viscose",
+    "bamboo"
+  ],
+  "only_100_percent_selected_fiber": false,
+  "excluded_fibers": [
+    "synthetic_fibers"
+  ],
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+Notes: Blouse or top; technique not stated.
+
+***
+
+YM-0004 | user_supplied
+
+I would like to make some socks, ideally using 100% merino wool or a merino-nylon blend. I have a budget of 50 PLN, and the yarn needs to have a yardage of approximately 400 meters per 100 grams.
+
+Expected parameters:
+{
+  "project_type": "socks",
+  "technique": null,
+  "skill_level": null,
+  "seasons": null,
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 50,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 400,
+  "yardage_max_m_per_100g": 400,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "merino_wool",
+    "polyamide"
+  ],
+  "only_100_percent_selected_fiber": false,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+Notes: Acceptable compositions: 100% merino wool OR a merino/polyamide blend; other blends are not explicitly accepted.
+
+***
+
+YM-0005 | user_supplied
+
+I want to knit a scarf for autumn or winter. My budget is between 120 and 300 PLN. I want to use DK weight yarn. I have sensitive skin, but I would still like the scarf to be made of wool. I am an intermediate knitter, and I want to use one strand of yarn.
+
+Expected parameters:
+{
+  "project_type": "scarf",
+  "technique": "knitting",
+  "skill_level": "intermediate",
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "budget_min_pln": 120,
+  "budget_target_pln": null,
+  "budget_max_pln": 300,
+  "yarn_weight_category": "DK",
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "wool"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": true,
+  "reference_yarn": null
+}
+
+***
+
+YM-0012 | synthetic_ai
+
+I would like to crochet a long summer dress using a yarn that drapes nicely. Viscose, bamboo or cotton would be ideal. I’m an experienced crocheter and expect to need around 800 grams of yarn. My maximum budget is 400 PLN.
+
+Expected parameters:
+{
+  "project_type": "dress",
+  "technique": "crochet",
+  "skill_level": "advanced",
+  "seasons": [
+    "summer"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 400,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 800,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "viscose",
+    "bamboo",
+    "cotton"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0031 | synthetic_ai
+
+I'm looking for yarn to make a knitted scarf for my dad. He doesn't mind slightly itchy yarn, so any type of wool should be fine. I want to use 5 mm needles and spend no more than 150 PLN.
+
+Expected parameters:
+{
+  "project_type": "scarf",
+  "technique": "knitting",
+  "skill_level": null,
+  "seasons": null,
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 150,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": 5,
+  "tool_size_max_mm": 5,
+  "preferred_fibers": [
+    "wool"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": false,
+  "reference_yarn": null
+}
+
+***
+
+YM-0033 | synthetic_ai
+
+I want to knit a baby blanket using 100% merino wool. It needs to be machine washable and suitable for sensitive skin. I'm planning to use 4 mm needles and approximately 800 grams of yarn. My maximum budget is 400 PLN.
+
+Expected parameters:
+{
+  "project_type": "blanket",
+  "technique": "knitting",
+  "skill_level": null,
+  "seasons": null,
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 400,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 800,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": 4,
+  "tool_size_max_mm": 4,
+  "preferred_fibers": [
+    "merino_wool"
+  ],
+  "only_100_percent_selected_fiber": true,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": true,
+  "sensitive_skin": true,
+  "reference_yarn": null
+}
+
+***
+
+YM-0036 | synthetic_ai
+
+I'm planning to knit an oversized jumper with 6 mm needles. I want it to be suitable for autumn and winter. Ideally, the yarn should contain wool, but I don't mind a small amount of acrylic. I have 300 PLN to spend.
+
+Expected parameters:
+{
+  "project_type": "sweater",
+  "technique": "knitting",
+  "skill_level": null,
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 300,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": 6,
+  "tool_size_max_mm": 6,
+  "preferred_fibers": [
+    "wool",
+    "acrylic"
+  ],
+  "only_100_percent_selected_fiber": false,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+Notes: Wool preferred; a small amount of acrylic is acceptable.
+
+***
+
+YM-0038 | synthetic_ai
+
+I'd like to knit a pair of leg warmers for winter. I need something stretchy and warm, preferably a wool blend. I don't have any allergies, and I can spend between 60 and 100 PLN.
+
+Expected parameters:
+{
+  "project_type": "leg_warmers",
+  "technique": "knitting",
+  "skill_level": null,
+  "seasons": [
+    "winter"
+  ],
+  "budget_min_pln": 60,
+  "budget_target_pln": null,
+  "budget_max_pln": 100,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "wool"
+  ],
+  "only_100_percent_selected_fiber": false,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0050 | synthetic_ai
+
+I'm looking for a yarn similar to DROPS Air for a winter cardigan. I like how lightweight and fluffy it is. However, I would prefer something without alpaca because it irritates my skin. My budget is 350 PLN.
+
+Expected parameters:
+{
+  "project_type": "cardigan",
+  "technique": null,
+  "skill_level": null,
+  "seasons": [
+    "winter"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 350,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": null,
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": [
+    "alpaca"
+  ],
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": "DROPS Air"
+}
+
+***
+
+YM-0052 | synthetic_ai
+
+I'd like to crochet a headband. I'm a complete beginner and only want to buy one or two skeins. Something soft and suitable for a 4 mm hook would be great. I can spend up to 40 PLN.
+
+Expected parameters:
+{
+  "project_type": "headband",
+  "technique": "crochet",
+  "skill_level": "beginner",
+  "seasons": null,
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 40,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": 1,
+  "skein_count_max": 2,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": 4,
+  "tool_size_max_mm": 4,
+  "preferred_fibers": null,
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0077 | synthetic_ai
+
+I’ve decided to knit leg warmers for my sister. I think I’ll need around 200 grams of yarn. I need to be able to put it in the washing machine. I’d like something warm and comfortable. This is meant to wear in autumn.
+
+Expected parameters:
+{
+  "project_type": "leg_warmers",
+  "technique": "knitting",
+  "skill_level": null,
+  "seasons": [
+    "autumn"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": null,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 200,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": null,
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": true,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0086 | synthetic_ai
+
+I’m planning to knit a cardigan. I’ll be using a single strand. I’m happy to work with difficult yarns and techniques. Only pure polyester, please. Ideally the yarn would cost me 125 zloty to PLN 180 in total. I need roughly 450 grams in total. I don’t have sensitive skin. This is meant for autumn.
+
+Expected parameters:
+{
+  "project_type": "cardigan",
+  "technique": "knitting",
+  "skill_level": "advanced",
+  "seasons": [
+    "autumn"
+  ],
+  "budget_min_pln": 125,
+  "budget_target_pln": null,
+  "budget_max_pln": 180,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 450,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "polyester"
+  ],
+  "only_100_percent_selected_fiber": true,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": false,
+  "reference_yarn": null
+}
+
+***
+
+YM-0087 | synthetic_ai
+
+My next knitting project is a skirt for myself to wear in autumn. I’ve been considering merino wool or silk. My budget for the yarn and materials is approximately PLN 150. The pattern calls for 400 g. I’d prefer worsted yarn, about 200 m per 100 g. The pattern uses 5 mm needles. I have a lot of experience with knitting. I don’t have sensitive skin. I want to work with one strand of yarn. I’m looking for yarn that will keep its shape.
+
+Expected parameters:
+{
+  "project_type": "skirt",
+  "technique": "knitting",
+  "skill_level": "advanced",
+  "seasons": [
+    "autumn"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": 150,
+  "budget_max_pln": null,
+  "yarn_weight_category": "worsted",
+  "yardage_min_m_per_100g": 200,
+  "yardage_max_m_per_100g": 200,
+  "total_yarn_weight_g": 400,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": 5,
+  "tool_size_max_mm": 5,
+  "preferred_fibers": [
+    "merino_wool",
+    "silk"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": false,
+  "reference_yarn": null
+}
+
+***
+
+YM-0095 | synthetic_ai
+
+I have a pattern for a dress that I want to knit for use during summer. I was thinking of using cotton. The pattern recommends fingering yarn. I want to work with one strand of yarn. I’m an intermediate knitter. My budget is around PLN 150. I don’t want the finished piece to feel too heavy.
+
+Expected parameters:
+{
+  "project_type": "dress",
+  "technique": "knitting",
+  "skill_level": "intermediate",
+  "seasons": [
+    "summer"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": 150,
+  "budget_max_pln": null,
+  "yarn_weight_category": "fingering",
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "cotton"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0100 | synthetic_ai
+
+I’ve decided to crochet a headband for myself for spring. I’m a beginner crocheter. I can spend between 20 and 30 PLN. I’m after a fabric with a nice drape. The pattern calls for 100 grams. I need yarn with roughly 100m/100g. I’d rather avoid mohair or nylon. I would prefer cotton or bamboo, but a blend is fine. It needs to survive regular machine washing.
+
+Expected parameters:
+{
+  "project_type": "headband",
+  "technique": "crochet",
+  "skill_level": "beginner",
+  "seasons": [
+    "spring"
+  ],
+  "budget_min_pln": 20,
+  "budget_target_pln": null,
+  "budget_max_pln": 30,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 100,
+  "yardage_max_m_per_100g": 100,
+  "total_yarn_weight_g": 100,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "cotton",
+    "bamboo"
+  ],
+  "only_100_percent_selected_fiber": false,
+  "excluded_fibers": [
+    "mohair",
+    "polyamide"
+  ],
+  "vegan_required": null,
+  "machine_washable_required": true,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0101 | synthetic_ai
+
+I’m planning to crochet a cushion cover for my partner. The yardage should be about 90 meters per 50 grams. I’m planning to use a 4.5 mm hook. It has to be entirely made of cotton. It would be nice if it didn’t split too easily. My budget for the yarn and materials is approximately PLN 40. I’m estimating 400 grams for the whole thing. I’ve been crocheting for years. I’m making it for year-round use.
+
+Expected parameters:
+{
+  "project_type": "cushion_cover",
+  "technique": "crochet",
+  "skill_level": "advanced",
+  "seasons": [
+    "all_seasons"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": 40,
+  "budget_max_pln": null,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 180,
+  "yardage_max_m_per_100g": 180,
+  "total_yarn_weight_g": 400,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": 4.5,
+  "tool_size_max_mm": 4.5,
+  "preferred_fibers": [
+    "cotton"
+  ],
+  "only_100_percent_selected_fiber": true,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0105 | synthetic_ai
+
+Ideally the yarn would cost me 60 PLN to 150 zł in total. I would like to crochet leg warmers for my partner for use during winter. It doesn’t have to be exceptionally soft. I’m an advanced crocheter. The yarn needs to be vegan. I’m planning to use a 5 mm hook. The yardage should be about 100 meters per 50 grams. I really like cotton, so that would be ideal. The pattern calls for 250 g.
+
+Expected parameters:
+{
+  "project_type": "leg_warmers",
+  "technique": "crochet",
+  "skill_level": "advanced",
+  "seasons": [
+    "winter"
+  ],
+  "budget_min_pln": 60,
+  "budget_target_pln": null,
+  "budget_max_pln": 150,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 200,
+  "yardage_max_m_per_100g": 200,
+  "total_yarn_weight_g": 250,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": 5,
+  "tool_size_max_mm": 5,
+  "preferred_fibers": [
+    "cotton"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": true,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0109 | synthetic_ai
+
+I need some yarn to knit a turtleneck sweater for a friend to wear in autumn. I’ve been knitting for years. I can spend between 150 and 250 PLN.
+
+Expected parameters:
+{
+  "project_type": "sweater",
+  "technique": "knitting",
+  "skill_level": "advanced",
+  "seasons": [
+    "autumn"
+  ],
+  "budget_min_pln": 150,
+  "budget_target_pln": null,
+  "budget_max_pln": 250,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": null,
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0110 | synthetic_ai
+
+I’ve decided to crochet a bucket hat for summer. Cotton would be my first choice. The pattern calls for 200 grams. Hand washing is fine with me. Something that feels cool against the skin would be nice. I’m planning to use a 5.5 mm hook. I’d prefer fingering yarn, about 420 m per 100 g. I’d describe my skill level as intermediate. I would rather spend about 50 PLN, but I could go up to PLN 100.
+
+Expected parameters:
+{
+  "project_type": "hat",
+  "technique": "crochet",
+  "skill_level": "intermediate",
+  "seasons": [
+    "summer"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": 50,
+  "budget_max_pln": 100,
+  "yarn_weight_category": "fingering",
+  "yardage_min_m_per_100g": 420,
+  "yardage_max_m_per_100g": 420,
+  "total_yarn_weight_g": 200,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": 5.5,
+  "tool_size_max_mm": 5.5,
+  "preferred_fibers": [
+    "cotton"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": false,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0120 | synthetic_ai
+
+I’m trying not to go over PLN 80. Looking for yarn for crocheted mittens. Preferably polyester. I would like something between 140 and 180 metres per 100 g. It’s intended for autumn. No doubling up; I want to use just one strand. I’m planning to use a 5.5 mm hook. I’ve made several projects already.
+
+Expected parameters:
+{
+  "project_type": "gloves",
+  "technique": "crochet",
+  "skill_level": "intermediate",
+  "seasons": [
+    "autumn"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 80,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 140,
+  "yardage_max_m_per_100g": 180,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": 5.5,
+  "tool_size_max_mm": 5.5,
+  "preferred_fibers": [
+    "polyester"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0133 | synthetic_ai
+
+crochet leg warmers - winter, no polyester or mohair, budget ~100 zł, 300g total, 4.75mm hook, machine washable.
+
+Expected parameters:
+{
+  "project_type": "leg_warmers",
+  "technique": "crochet",
+  "skill_level": null,
+  "seasons": [
+    "winter"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": 100,
+  "budget_max_pln": null,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 300,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": 4.75,
+  "tool_size_max_mm": 4.75,
+  "preferred_fibers": null,
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": [
+    "polyester",
+    "mohair"
+  ],
+  "vegan_required": null,
+  "machine_washable_required": true,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0148 | synthetic_ai
+
+I’m hoping to knit a pair of mittens as a gift for use during winter. I’ve made several projects already. I already own 5mm needles. Softness is important because my skin is very sensitive. The pattern recommends worsted yarn. I want it to be 100% wool. The pattern calls for 75 g.
+
+Expected parameters:
+{
+  "project_type": "gloves",
+  "technique": "knitting",
+  "skill_level": "intermediate",
+  "seasons": [
+    "winter"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": null,
+  "yarn_weight_category": "worsted",
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 75,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": 5,
+  "tool_size_max_mm": 5,
+  "preferred_fibers": [
+    "wool"
+  ],
+  "only_100_percent_selected_fiber": true,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": true,
+  "reference_yarn": null
+}
+
+***
+
+YM-0165 | synthetic_ai
+
+For my next project I’d like to knit a turtleneck sweater for a friend. I have set aside 350 zł just for the yarn. I’m not bothered by slightly scratchy yarn. I want to work with one strand of yarn. I am looking for yarn that contains linen. I need roughly 400 g in total. The yardage should be about 60 meters per 50 grams. I’m making it for use during winter. I’m looking for yarn that will keep its shape. Natural fibres only, please. I already own 5.5mm needles.
+
+Expected parameters:
+{
+  "project_type": "sweater",
+  "technique": "knitting",
+  "skill_level": null,
+  "seasons": [
+    "winter"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 350,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 120,
+  "yardage_max_m_per_100g": 120,
+  "total_yarn_weight_g": 400,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": 5.5,
+  "tool_size_max_mm": 5.5,
+  "preferred_fibers": [
+    "linen"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": [
+    "synthetic_fibers"
+  ],
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": false,
+  "reference_yarn": null
+}
+
+Notes: Natural fibres only. Excluded synthetic fibres represent this broad restriction; regenerated cellulose classification is not specified.
+
+***
+
+YM-0169 | synthetic_ai
+
+I’ve decided to knit a sweater for my partner to wear in winter. Ideally something containing cotton or wool. I’m an intermediate knitter.
+
+Expected parameters:
+{
+  "project_type": "sweater",
+  "technique": "knitting",
+  "skill_level": "intermediate",
+  "seasons": [
+    "winter"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": null,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "cotton",
+    "wool"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0202 | synthetic_ai
+
+crocheted socks: winter, 100% wool, budget ~40 zł, 360m/100g, machine washable, i don’t want synthetic fibres.
+
+Expected parameters:
+{
+  "project_type": "socks",
+  "technique": "crochet",
+  "skill_level": null,
+  "seasons": [
+    "winter"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": 40,
+  "budget_max_pln": null,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 360,
+  "yardage_max_m_per_100g": 360,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "wool"
+  ],
+  "only_100_percent_selected_fiber": true,
+  "excluded_fibers": [
+    "synthetic_fibers"
+  ],
+  "vegan_required": null,
+  "machine_washable_required": true,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0209 | synthetic_ai
+
+Any ideas? I have a pattern for a blanket that I want to crochet. I’m open to merino wool or silk or a mixture of those. I can spend between 160 and 400 PLN. It doesn’t have to be exceptionally soft. I don’t mind washing it by hand. I’ll be using a single strand. It’s intended for autumn. Does anyone know a good option?
+
+Expected parameters:
+{
+  "project_type": "blanket",
+  "technique": "crochet",
+  "skill_level": null,
+  "seasons": [
+    "autumn"
+  ],
+  "budget_min_pln": 160,
+  "budget_target_pln": null,
+  "budget_max_pln": 400,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "merino_wool",
+    "silk"
+  ],
+  "only_100_percent_selected_fiber": false,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": false,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0226 | synthetic_ai
+
+For my next project I’d like to crochet a cardigan for my sister for autumn. My minimum budget is PLN 160 and the maximum is 200 zloty. I would prefer a hook size between 4.5 and 5.5 mm. I’ve been crocheting for years.
+
+Expected parameters:
+{
+  "project_type": "cardigan",
+  "technique": "crochet",
+  "skill_level": "advanced",
+  "seasons": [
+    "autumn"
+  ],
+  "budget_min_pln": 160,
+  "budget_target_pln": null,
+  "budget_max_pln": 200,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": 4.5,
+  "tool_size_max_mm": 5.5,
+  "preferred_fibers": null,
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0229 | synthetic_ai
+
+I would like to crochet a blouse for a friend. I don’t want to have to hand wash it. I have some experience with crocheting. I want to work with one strand of yarn. The pattern calls for 200g. The pattern uses a 2 mm hook. A blend of cashmere and wool would be ideal. I would rather spend about PLN 90, but I could go up to 150 zł. It’s intended to wear in autumn.
+
+Expected parameters:
+{
+  "project_type": "blouse",
+  "technique": "crochet",
+  "skill_level": "intermediate",
+  "seasons": [
+    "autumn"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": 90,
+  "budget_max_pln": 150,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 200,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": 2,
+  "tool_size_max_mm": 2,
+  "preferred_fibers": [
+    "cashmere",
+    "wool"
+  ],
+  "only_100_percent_selected_fiber": false,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": true,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+Notes: The named fibres are explicitly requested as a blend, not merely alternative single fibres.
+
+***
+
+YM-0231 | synthetic_ai
+
+Looking for yarn for a knitted hat for winter. I’ve been considering wool or acrylic. I’m planning to use 6 mm needles. I’d like to keep the total cost under 40 zloty. The label should say approximately 55 m per 50 g. I’ll be using a single strand.
+
+Expected parameters:
+{
+  "project_type": "hat",
+  "technique": "knitting",
+  "skill_level": null,
+  "seasons": [
+    "winter"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 40,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 110,
+  "yardage_max_m_per_100g": 110,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": 6,
+  "tool_size_max_mm": 6,
+  "preferred_fibers": [
+    "wool",
+    "acrylic"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0234 | synthetic_ai
+
+I’m going to crochet a shawl for a friend for summer. I’d prefer bamboo, although a blend is fine. I’m trying not to go over 100 PLN. The yardage should be about 350 meters per 50 grams. I already own a 2mm hook. I’m a beginner crocheter. Hand washing is fine with me. I expect to use about 2 balls of yarn.
+
+Expected parameters:
+{
+  "project_type": "shawl",
+  "technique": "crochet",
+  "skill_level": "beginner",
+  "seasons": [
+    "summer"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 100,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 700,
+  "yardage_max_m_per_100g": 700,
+  "total_yarn_weight_g": null,
+  "skein_count_min": 2,
+  "skein_count_max": 2,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": 2,
+  "tool_size_max_mm": 2,
+  "preferred_fibers": [
+    "bamboo"
+  ],
+  "only_100_percent_selected_fiber": false,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": false,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0239 | synthetic_ai
+
+vest (crocheting): autumn, 150-250 PLN budget, begginer, It should be soft but still fairly durable, 3 strands, prefer wool, 850m/100g.
+
+Expected parameters:
+{
+  "project_type": "vest",
+  "technique": "crochet",
+  "skill_level": "beginner",
+  "seasons": [
+    "autumn"
+  ],
+  "budget_min_pln": 150,
+  "budget_target_pln": null,
+  "budget_max_pln": 250,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 850,
+  "yardage_max_m_per_100g": 850,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 3,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "wool"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0244 | synthetic_ai
+
+crochetting - table runner / all year round, 300 grams total, It doesn’t need to be vegan, 40-80 PLN budget, no bamboo, sensitive skin.
+
+Expected parameters:
+{
+  "project_type": "table_runner",
+  "technique": "crochet",
+  "skill_level": null,
+  "seasons": [
+    "all_seasons"
+  ],
+  "budget_min_pln": 40,
+  "budget_target_pln": null,
+  "budget_max_pln": 80,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 300,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": null,
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": [
+    "bamboo"
+  ],
+  "vegan_required": false,
+  "machine_washable_required": null,
+  "sensitive_skin": true,
+  "reference_yarn": null
+}
+
+***
+
+YM-0256 | synthetic_ai
+
+My next knitting project is a top as a gift for any season. I want to work with one strand of yarn. My budget for the yarn and materials is approximately 60 zloty. I need roughly 200 g in total. I’m open to cotton or wool or a mixture of those. I want something that will last a long time. I’m planning to use 3.25 mm needles. I can’t stand yarn that feels prickly. I would like to use DK weight yarn.
+
+Expected parameters:
+{
+  "project_type": "top",
+  "technique": "knitting",
+  "skill_level": null,
+  "seasons": [
+    "all_seasons"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": 60,
+  "budget_max_pln": null,
+  "yarn_weight_category": "DK",
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 200,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": 3.25,
+  "tool_size_max_mm": 3.25,
+  "preferred_fibers": [
+    "cotton",
+    "wool"
+  ],
+  "only_100_percent_selected_fiber": false,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": true,
+  "reference_yarn": null
+}
+
+***
+
+YM-0276 | synthetic_ai
+
+I would like to knit a beach cover-up for a friend. I don’t mind washing it by hand. I’d describe my skill level as intermediate. I don’t want synthetic fibres. I would like something between 320 and 360 metres per 100 g. This is meant for use during summer. Softness is important because my skin is very sensitive. I want to work with one strand of yarn. I don’t want any cotton in the yarn. I really like silk, so that would be ideal. 3.25 mm needles are what I have. I expect to use about 6 balls of yarn. My budget for the yarn and materials is approximately 200 PLN.
+
+Expected parameters:
+{
+  "project_type": "beach_cover_up",
+  "technique": "knitting",
+  "skill_level": "intermediate",
+  "seasons": [
+    "summer"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": 200,
+  "budget_max_pln": null,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 320,
+  "yardage_max_m_per_100g": 360,
+  "total_yarn_weight_g": null,
+  "skein_count_min": 6,
+  "skein_count_max": 6,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": 3.25,
+  "tool_size_max_mm": 3.25,
+  "preferred_fibers": [
+    "silk"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": [
+    "synthetic_fibers",
+    "cotton"
+  ],
+  "vegan_required": null,
+  "machine_washable_required": false,
+  "sensitive_skin": true,
+  "reference_yarn": null
+}
+
+***
+
+YM-0287 | synthetic_ai
+
+Any ideas? For my next project I’d like to knit a hat. I’ve been considering cotton or viscose. I expect to use about 3 balls of yarn. I’d prefer DK yarn, about 250 m per 100 g. I’m happy to use anything suitable for 4.5–5.5 mm needles. I have very little experience with knitting. Hand washing is fine with me. The pattern is worked using 2 strands at once. I’m making it for use during summer.
+
+Expected parameters:
+{
+  "project_type": "hat",
+  "technique": "knitting",
+  "skill_level": "beginner",
+  "seasons": [
+    "summer"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": null,
+  "yarn_weight_category": "DK",
+  "yardage_min_m_per_100g": 250,
+  "yardage_max_m_per_100g": 250,
+  "total_yarn_weight_g": null,
+  "skein_count_min": 3,
+  "skein_count_max": 3,
+  "skein_weight_g": null,
+  "strands_held_together": 2,
+  "tool_size_min_mm": 4.5,
+  "tool_size_max_mm": 5.5,
+  "preferred_fibers": [
+    "cotton",
+    "viscose"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": false,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0290 | synthetic_ai
+
+I’m planning to crochet a shawl as a gift for winter. I’m an intermediate crocheter. Anything with merino wool or nylon in it would be great. I’d like to keep the total cost under 150 zł. No silk or cashmere, please. The pattern calls for 300g. I don’t want to have to hand wash it. I’d like something warm and comfortable. I would like to use lace weight yarn.
+
+Expected parameters:
+{
+  "project_type": "shawl",
+  "technique": "crochet",
+  "skill_level": "intermediate",
+  "seasons": [
+    "winter"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 150,
+  "yarn_weight_category": "lace",
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 300,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "merino_wool",
+    "polyamide"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": [
+    "silk",
+    "cashmere"
+  ],
+  "vegan_required": null,
+  "machine_washable_required": true,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0302 | synthetic_ai
+
+I want to crochet a baby cardigan for my sister for use during autumn. I’m after something in fingering weight. I really like polyester, so that would be ideal. It doesn’t have to be exceptionally soft. Wool is not an option for me. I have a lot of experience with crocheting. I’m estimating 200 g for the whole thing. It must be machine washable. The pattern is worked using 3 strands at once. I’d like to keep the total cost under 100 zloty.
+
+Expected parameters:
+{
+  "project_type": "cardigan",
+  "technique": "crochet",
+  "skill_level": "advanced",
+  "seasons": [
+    "autumn"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 100,
+  "yarn_weight_category": "fingering",
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 200,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 3,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "polyester"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": [
+    "wool"
+  ],
+  "vegan_required": null,
+  "machine_washable_required": true,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0306 | synthetic_ai
+
+I’m trying not to go over 60 zł. I would like to crochet a bucket hat for myself to wear in spring. I would like to use aran weight yarn. No doubling up; I want to use just one strand. I’m an advanced crocheter. I’m happy to use anything suitable for 5–6 mm hook. No animal fibres, please.
+
+Expected parameters:
+{
+  "project_type": "hat",
+  "technique": "crochet",
+  "skill_level": "advanced",
+  "seasons": [
+    "spring"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 60,
+  "yarn_weight_category": "aran",
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": 5,
+  "tool_size_max_mm": 6,
+  "preferred_fibers": null,
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": true,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0350 | synthetic_ai
+
+My next crocheting project is a cardigan for use during summer. My budget for the yarn and materials is approximately 180 zloty. I don’t have sensitive skin. I’m an intermediate crocheter. 5 mm is the hook size I’m using. I would like to use worsted weight yarn.
+
+Expected parameters:
+{
+  "project_type": "cardigan",
+  "technique": "crochet",
+  "skill_level": "intermediate",
+  "seasons": [
+    "summer"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": 180,
+  "budget_max_pln": null,
+  "yarn_weight_category": "worsted",
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": 5,
+  "tool_size_max_mm": 5,
+  "preferred_fibers": null,
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": false,
+  "reference_yarn": null
+}
+
+***
+
+YM-0354 | synthetic_ai
+
+knitting - turtleneck sweater / winter, No acrylic, nylon or polyester, max 300 pln, no sensitive skin, I’d like something warm and comfortable, 100% wool, 5mm needles.
+
+Expected parameters:
+{
+  "project_type": "sweater",
+  "technique": "knitting",
+  "skill_level": null,
+  "seasons": [
+    "winter"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 300,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": 5,
+  "tool_size_max_mm": 5,
+  "preferred_fibers": [
+    "wool"
+  ],
+  "only_100_percent_selected_fiber": true,
+  "excluded_fibers": [
+    "acrylic",
+    "polyamide",
+    "polyester"
+  ],
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": false,
+  "reference_yarn": null
+}
+
+***
+
+YM-0358 | synthetic_ai
+
+I need some yarn to crochet a blanket for winter. No more than 200 PLN for the whole project. I’ve only just started crocheting. I don’t want to have to hand wash it.
+
+Expected parameters:
+{
+  "project_type": "blanket",
+  "technique": "crochet",
+  "skill_level": "beginner",
+  "seasons": [
+    "winter"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 200,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": null,
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": true,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0373 | synthetic_ai
+
+I have a pattern for a blouse that I want to crochet. It looks like I’ll need 4 x 100g balls. I’ve been considering cashmere or wool. I want to hold 3 strands of yarn together. I’m making it for autumn. I’m planning to use a 4.25 mm hook. I need to be able to put it in the washing machine. No cotton or mohair, please. I would rather spend about 150 PLN, but I could go up to 250 PLN. I’m looking for around 800 metres per 100 grams.
+
+Expected parameters:
+{
+  "project_type": "blouse",
+  "technique": "crochet",
+  "skill_level": null,
+  "seasons": [
+    "autumn"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": 150,
+  "budget_max_pln": 250,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 800,
+  "yardage_max_m_per_100g": 800,
+  "total_yarn_weight_g": 400,
+  "skein_count_min": 4,
+  "skein_count_max": 4,
+  "skein_weight_g": 100,
+  "strands_held_together": 3,
+  "tool_size_min_mm": 4.25,
+  "tool_size_max_mm": 4.25,
+  "preferred_fibers": [
+    "cashmere",
+    "wool"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": [
+    "cotton",
+    "mohair"
+  ],
+  "vegan_required": null,
+  "machine_washable_required": true,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+Notes: Total yarn weight calculated from the stated number and weight of skeins.
+
+***
+
+YM-0376 | synthetic_ai
+
+Hey, My next crocheting project is a skirt for spring. I don’t have sensitive skin. I’d like to buy 5 skeins, each weighing 100 g. The yardage should be about 190 meters per 50 grams. I’ve only just started crocheting. A blend of linen and viscose would be ideal. Natural fibres only, please. The pattern uses a 3.25 mm hook.
+
+Expected parameters:
+{
+  "project_type": "skirt",
+  "technique": "crochet",
+  "skill_level": "beginner",
+  "seasons": [
+    "spring"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": null,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 380,
+  "yardage_max_m_per_100g": 380,
+  "total_yarn_weight_g": 500,
+  "skein_count_min": 5,
+  "skein_count_max": 5,
+  "skein_weight_g": 100,
+  "strands_held_together": null,
+  "tool_size_min_mm": 3.25,
+  "tool_size_max_mm": 3.25,
+  "preferred_fibers": [
+    "linen",
+    "viscose"
+  ],
+  "only_100_percent_selected_fiber": false,
+  "excluded_fibers": [
+    "synthetic_fibers"
+  ],
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": false,
+  "reference_yarn": null
+}
+
+Notes: Total yarn weight calculated from the stated number and weight of skeins. Natural fibres only. Excluded synthetic fibres represent this broad restriction; regenerated cellulose classification is not specified. The named fibres are explicitly requested as a blend, not merely alternative single fibres.
+
+***
+
+YM-0379 | synthetic_ai
+
+My next crocheting project is slippers as a gift. I was thinking of using acrylic. I have set aside 40 zloty just for the yarn. I’m happy to use anything suitable for 5–6 mm hook. I have sensitive skin. Hand washing is fine with me. No doubling up; I want to use just one strand. The yarn needs to be vegan. It’s intended for any season.
+
+Expected parameters:
+{
+  "project_type": "slippers",
+  "technique": "crochet",
+  "skill_level": null,
+  "seasons": [
+    "all_seasons"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 40,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": 5,
+  "tool_size_max_mm": 6,
+  "preferred_fibers": [
+    "acrylic"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": true,
+  "machine_washable_required": false,
+  "sensitive_skin": true,
+  "reference_yarn": null
+}
+
+***
+
+YM-0393 | synthetic_ai
+
+I’ve decided to crochet a pair of gloves for my partner. I’m planning to use a 6 mm hook. It doesn’t have to be exceptionally soft. It’s intended to wear in spring.
+
+Expected parameters:
+{
+  "project_type": "gloves",
+  "technique": "crochet",
+  "skill_level": null,
+  "seasons": [
+    "spring"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": null,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": 6,
+  "tool_size_max_mm": 6,
+  "preferred_fibers": null,
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0395 | synthetic_ai
+
+Could you help me find yarn for a crocheted top? I want it to be 100% bamboo. I don’t want any linen in the yarn. I would rather spend about 45 zł, but I could go up to 80 PLN. The pattern calls for 300 grams. I’m an intermediate crocheter. I don’t want to have to hand wash it. This is meant to wear in spring.
+
+Expected parameters:
+{
+  "project_type": "top",
+  "technique": "crochet",
+  "skill_level": "intermediate",
+  "seasons": [
+    "spring"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": 45,
+  "budget_max_pln": 80,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 300,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "bamboo"
+  ],
+  "only_100_percent_selected_fiber": true,
+  "excluded_fibers": [
+    "linen"
+  ],
+  "vegan_required": null,
+  "machine_washable_required": true,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0435 | synthetic_ai
+
+My budget is around PLN 400. I need some yarn to knit a poncho for my mum for autumn. I need yarn with roughly 360m/100g. The pattern calls for 500g. I want to hold 3 strands of yarn together. I want a cosy result without too much weight. I would prefer cashmere or wool, but a blend is fine.
+
+Expected parameters:
+{
+  "project_type": "poncho",
+  "technique": "knitting",
+  "skill_level": null,
+  "seasons": [
+    "autumn"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": 400,
+  "budget_max_pln": null,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 360,
+  "yardage_max_m_per_100g": 360,
+  "total_yarn_weight_g": 500,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 3,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "cashmere",
+    "wool"
+  ],
+  "only_100_percent_selected_fiber": false,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0438 | synthetic_ai
+
+I’ve decided to knit a bag. I’d prefer cotton, although a blend is fine. I would rather spend about 45 PLN, but I could go up to 120 PLN. I’m looking for around 220 metres per 100 grams. I’m happy to use anything suitable for 2.75–3.75 mm needles. I have some experience with knitting. My skin reacts badly to scratchy yarn. I don’t mind washing it by hand. I’ll be using a single strand. I’d like a nice balance of softness and durability. I’m making it for year-round use.
+
+Expected parameters:
+{
+  "project_type": "bag",
+  "technique": "knitting",
+  "skill_level": "intermediate",
+  "seasons": [
+    "all_seasons"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": 45,
+  "budget_max_pln": 120,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 220,
+  "yardage_max_m_per_100g": 220,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": 2.75,
+  "tool_size_max_mm": 3.75,
+  "preferred_fibers": [
+    "cotton"
+  ],
+  "only_100_percent_selected_fiber": false,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": false,
+  "sensitive_skin": true,
+  "reference_yarn": null
+}
+
+***
+
+YM-0465 | synthetic_ai
+
+I’ve decided to crochet a blanket for year-round use. I only want plant-based or synthetic yarn. The pattern uses a 6 mm hook. The yardage should be about 100 meters per 50 grams. No mohair, please. I want it to be 100% linen. My budget is around 200 zloty.
+
+Expected parameters:
+{
+  "project_type": "blanket",
+  "technique": "crochet",
+  "skill_level": null,
+  "seasons": [
+    "all_seasons"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": 200,
+  "budget_max_pln": null,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 200,
+  "yardage_max_m_per_100g": 200,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": 6,
+  "tool_size_max_mm": 6,
+  "preferred_fibers": [
+    "linen"
+  ],
+  "only_100_percent_selected_fiber": true,
+  "excluded_fibers": [
+    "mohair"
+  ],
+  "vegan_required": true,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0470 | synthetic_ai
+
+I would like to crochet a table runner for my partner. I would prefer cotton or linen, but a blend is fine. I’m planning to use a 3.5 mm hook. No doubling up; I want to use just one strand. I need roughly 100 g in total. I’m a beginner crocheter. Hand washing is fine with me. This is meant for summer. I’m after something in DK weight. My budget is around 40 zloty.
+
+Expected parameters:
+{
+  "project_type": "table_runner",
+  "technique": "crochet",
+  "skill_level": "beginner",
+  "seasons": [
+    "summer"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": 40,
+  "budget_max_pln": null,
+  "yarn_weight_category": "DK",
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 100,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": 3.5,
+  "tool_size_max_mm": 3.5,
+  "preferred_fibers": [
+    "cotton",
+    "linen"
+  ],
+  "only_100_percent_selected_fiber": false,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": false,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0476 | synthetic_ai
+
+I’m hoping to knit a dress. Linen would be my first choice. I can’t wear anything with merino wool in it. I can spend between 200 and 250 PLN. I’m after something in fingering weight. The pattern uses 2.5 mm needles. I’m happy to work with difficult yarns and techniques. I don’t mind washing it by hand. I’ll be using a single strand. No acrylic, nylon or polyester. I’m making it for autumn.
+
+Expected parameters:
+{
+  "project_type": "dress",
+  "technique": "knitting",
+  "skill_level": "advanced",
+  "seasons": [
+    "autumn"
+  ],
+  "budget_min_pln": 200,
+  "budget_target_pln": null,
+  "budget_max_pln": 250,
+  "yarn_weight_category": "fingering",
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": 2.5,
+  "tool_size_max_mm": 2.5,
+  "preferred_fibers": [
+    "linen"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": [
+    "merino_wool",
+    "acrylic",
+    "polyamide",
+    "polyester"
+  ],
+  "vegan_required": null,
+  "machine_washable_required": false,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0523 | synthetic_ai
+
+I need some yarn to knit a turtleneck sweater. I consider myself an experienced knitter. I can spend between 70 and 180 PLN. I would prefer cashmere or wool, but a blend is fine. I’m looking for yarn that will keep its shape.
+
+Expected parameters:
+{
+  "project_type": "sweater",
+  "technique": "knitting",
+  "skill_level": "advanced",
+  "seasons": null,
+  "budget_min_pln": 70,
+  "budget_target_pln": null,
+  "budget_max_pln": 180,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "cashmere",
+    "wool"
+  ],
+  "only_100_percent_selected_fiber": false,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0555 | synthetic_ai
+
+I have a pattern for a scarf that I want to knit. Something that feels cool against the skin would be nice. The label should say approximately 450 m per 50 g. I’m making it for spring.
+
+Expected parameters:
+{
+  "project_type": "scarf",
+  "technique": "knitting",
+  "skill_level": null,
+  "seasons": [
+    "spring"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": null,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 900,
+  "yardage_max_m_per_100g": 900,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": null,
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0564 | synthetic_ai
+
+I’ve decided to crochet a scarf for my sister. This is meant for use during autumn or winter. I don’t mind washing it by hand.
+
+Expected parameters:
+{
+  "project_type": "scarf",
+  "technique": "crochet",
+  "skill_level": null,
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": null,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": null,
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": false,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0571 | synthetic_ai
+
+I have a pattern for a shawl that I want to knit. Preferably viscose. My minimum budget is 70 PLN and the maximum is PLN 100. I would like something between 830 and 870 metres per 100 g. I already own 3mm needles. This will be my first knitting project. It doesn’t have to be exceptionally soft. Hand washing is fine with me. I want to hold 2 strands of yarn together. I don’t use animal-derived materials. I’m making it to wear in summer.
+
+Expected parameters:
+{
+  "project_type": "shawl",
+  "technique": "knitting",
+  "skill_level": "beginner",
+  "seasons": [
+    "summer"
+  ],
+  "budget_min_pln": 70,
+  "budget_target_pln": null,
+  "budget_max_pln": 100,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 830,
+  "yardage_max_m_per_100g": 870,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 2,
+  "tool_size_min_mm": 3,
+  "tool_size_max_mm": 3,
+  "preferred_fibers": [
+    "viscose"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": true,
+  "machine_washable_required": false,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0580 | synthetic_ai
+
+I need some yarn to knit fingerless gloves as a gift for winter. The pattern uses 4 mm needles. Ideally something containing wool or acrylic. I need to be able to put it in the washing machine. I’m fine with animal fibres. I’m after something in worsted weight. I have set aside 40 PLN just for the yarn.
+
+Expected parameters:
+{
+  "project_type": "gloves",
+  "technique": "knitting",
+  "skill_level": null,
+  "seasons": [
+    "winter"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 40,
+  "yarn_weight_category": "worsted",
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": 4,
+  "tool_size_max_mm": 4,
+  "preferred_fibers": [
+    "wool",
+    "acrylic"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": false,
+  "machine_washable_required": true,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0597 | synthetic_ai
+
+I need some yarn to crochet a shawl for my sister for use during autumn. Softness is important because my skin is very sensitive. It doesn’t need to be vegan. Viscose is not an option for me. The pattern is worked using 4 strands at once. No more than 300 PLN for the whole project. I’d like to buy 3 skeins, each weighing 100 g. No blends, just silk.
+
+Expected parameters:
+{
+  "project_type": "shawl",
+  "technique": "crochet",
+  "skill_level": null,
+  "seasons": [
+    "autumn"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 300,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 300,
+  "skein_count_min": 3,
+  "skein_count_max": 3,
+  "skein_weight_g": 100,
+  "strands_held_together": 4,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "silk"
+  ],
+  "only_100_percent_selected_fiber": true,
+  "excluded_fibers": [
+    "viscose"
+  ],
+  "vegan_required": false,
+  "machine_washable_required": null,
+  "sensitive_skin": true,
+  "reference_yarn": null
+}
+
+Notes: Total yarn weight calculated from the stated number and weight of skeins.
+
+***
+
+YM-0609 | synthetic_ai
+
+I’m hoping to knit shorts for my sister. My budget is around 80 zloty. It looks like I’ll need 4 x 50g balls. This is meant to wear in summer. I need yarn with roughly 340m/100g. Anything with cotton or polyester in it would be great. I want to work with one strand of yarn. I have some experience with knitting.
+
+Expected parameters:
+{
+  "project_type": "shorts",
+  "technique": "knitting",
+  "skill_level": "intermediate",
+  "seasons": [
+    "summer"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": 80,
+  "budget_max_pln": null,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 340,
+  "yardage_max_m_per_100g": 340,
+  "total_yarn_weight_g": 200,
+  "skein_count_min": 4,
+  "skein_count_max": 4,
+  "skein_weight_g": 50,
+  "strands_held_together": 1,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "cotton",
+    "polyester"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+Notes: Total yarn weight calculated from the stated number and weight of skeins.
+
+***
+
+YM-0610 | synthetic_ai
+
+I have a pattern for a cushion cover that I want to knit for year-round use. Alpaca would be my first choice. Ideally the yarn would cost me 30 PLN to 40 zł in total. It looks like I’ll need 2 x 100g balls. I would prefer a needles size between 3.5 and 4.5 mm. The pattern is worked using 4 strands at once.
+
+Expected parameters:
+{
+  "project_type": "cushion_cover",
+  "technique": "knitting",
+  "skill_level": null,
+  "seasons": [
+    "all_seasons"
+  ],
+  "budget_min_pln": 30,
+  "budget_target_pln": null,
+  "budget_max_pln": 40,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 200,
+  "skein_count_min": 2,
+  "skein_count_max": 2,
+  "skein_weight_g": 100,
+  "strands_held_together": 4,
+  "tool_size_min_mm": 3.5,
+  "tool_size_max_mm": 4.5,
+  "preferred_fibers": [
+    "alpaca"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+Notes: Total yarn weight calculated from the stated number and weight of skeins.
+
+***
+
+YM-0622 | synthetic_ai
+
+Looking for yarn for crocheted shorts. My budget is around PLN 80. I get itchy very easily, so the yarn needs to be soft against the skin. I want to work with one strand of yarn. I’m after something in DK weight. I’d describe my skill level as intermediate. I was thinking of using acrylic. I already own a 4mm hook. It’s intended for use during summer. I can’t wear anything with wool or nylon in it. I only want plant-based or synthetic yarn. I’d prefer something that can be machine washed.
+
+Expected parameters:
+{
+  "project_type": "shorts",
+  "technique": "crochet",
+  "skill_level": "intermediate",
+  "seasons": [
+    "summer"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": 80,
+  "budget_max_pln": null,
+  "yarn_weight_category": "DK",
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": 4,
+  "tool_size_max_mm": 4,
+  "preferred_fibers": [
+    "acrylic"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": [
+    "wool",
+    "polyamide"
+  ],
+  "vegan_required": true,
+  "machine_washable_required": true,
+  "sensitive_skin": true,
+  "reference_yarn": null
+}
+
+***
+
+YM-0624 | synthetic_ai
+
+Hey, I’m planning to crochet gloves for my mum. Anything with alpaca or wool in it would be great. Ideally the yarn would cost me PLN 10 to 35 zł in total. The label should say approximately 160 m per 50 g. I’d describe my skill level as intermediate. I’d prefer something that can be machine washed. I’d like to use 2 strands, not just one. This is meant to wear in winter.
+
+Expected parameters:
+{
+  "project_type": "gloves",
+  "technique": "crochet",
+  "skill_level": "intermediate",
+  "seasons": [
+    "winter"
+  ],
+  "budget_min_pln": 10,
+  "budget_target_pln": null,
+  "budget_max_pln": 35,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 320,
+  "yardage_max_m_per_100g": 320,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 2,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "alpaca",
+    "wool"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": true,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0639 | synthetic_ai
+
+I’ve decided to crochet a shawl for myself for use during autumn. I’m open to merino wool or nylon or a mixture of those. I expect to use about 3 balls of yarn. It must be machine washable. I’ll be using a single strand. I want a cosy result without too much weight.
+
+Expected parameters:
+{
+  "project_type": "shawl",
+  "technique": "crochet",
+  "skill_level": null,
+  "seasons": [
+    "autumn"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": null,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": 3,
+  "skein_count_max": 3,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "merino_wool",
+    "polyamide"
+  ],
+  "only_100_percent_selected_fiber": false,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": true,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0649 | synthetic_ai
+
+For my next project I’d like to knit a cardigan for use during summer. Ideally something containing cotton or linen. My budget for the yarn and materials is approximately 200 zloty. I think I’ll need around 400 grams of yarn. The label should say approximately 190 m per 100 g. I would prefer a needles size between 5 and 6 mm. This will be my first knitting project. It needs to be suitable for someone with sensitive skin. I want to hold 2 strands of yarn together. The yarn needs to be vegan.
+
+Expected parameters:
+{
+  "project_type": "cardigan",
+  "technique": "knitting",
+  "skill_level": "beginner",
+  "seasons": [
+    "summer"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": 200,
+  "budget_max_pln": null,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 190,
+  "yardage_max_m_per_100g": 190,
+  "total_yarn_weight_g": 400,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 2,
+  "tool_size_min_mm": 5,
+  "tool_size_max_mm": 6,
+  "preferred_fibers": [
+    "cotton",
+    "linen"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": true,
+  "machine_washable_required": null,
+  "sensitive_skin": true,
+  "reference_yarn": null
+}
+
+***
+
+YM-0656 | synthetic_ai
+
+Hi! I’m going to crochet a cushion cover as a gift for year-round use. I have sensitive skin. I’m fine with animal fibres. Silk would be my first choice. I’d describe my skill level as intermediate. My minimum budget is PLN 20 and the maximum is PLN 40. I’m looking for around 360 metres per 100 grams. I’d like to buy 8 skeins, each weighing 50 g. I’d like to use 3 strands, not just one.
+
+Expected parameters:
+{
+  "project_type": "cushion_cover",
+  "technique": "crochet",
+  "skill_level": "intermediate",
+  "seasons": [
+    "all_seasons"
+  ],
+  "budget_min_pln": 20,
+  "budget_target_pln": null,
+  "budget_max_pln": 40,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 360,
+  "yardage_max_m_per_100g": 360,
+  "total_yarn_weight_g": 400,
+  "skein_count_min": 8,
+  "skein_count_max": 8,
+  "skein_weight_g": 50,
+  "strands_held_together": 3,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "silk"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": false,
+  "machine_washable_required": null,
+  "sensitive_skin": true,
+  "reference_yarn": null
+}
+
+Notes: Total yarn weight calculated from the stated number and weight of skeins.
+
+***
+
+YM-0660 | synthetic_ai
+
+Hey, Looking for yarn for knitted slippers for use during autumn. It must be machine washable. My budget for the yarn and materials is approximately 100 zloty. Natural fibres only, please. I have very little experience with knitting. The yardage should be about 60 meters per 50 grams. Please don’t suggest anything containing linen or acrylic.
+
+Expected parameters:
+{
+  "project_type": "slippers",
+  "technique": "knitting",
+  "skill_level": "beginner",
+  "seasons": [
+    "autumn"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": 100,
+  "budget_max_pln": null,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 120,
+  "yardage_max_m_per_100g": 120,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": null,
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": [
+    "synthetic_fibers",
+    "linen",
+    "acrylic"
+  ],
+  "vegan_required": null,
+  "machine_washable_required": true,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+Notes: Natural fibres only. Excluded synthetic fibres represent this broad restriction; regenerated cellulose classification is not specified.
+
+***
+
+YM-0671 | synthetic_ai
+
+I’m hoping to knit a bag for my partner. The pattern calls for 600 g. I’ve made several projects already. My skin is not particularly sensitive. I already own 5mm needles. I’m making it for year-round use. Hand washing is fine with me. I’d prefer merino wool, although a blend is fine. I would like to use aran weight yarn. I’m trying not to go over PLN 120.
+
+Expected parameters:
+{
+  "project_type": "bag",
+  "technique": "knitting",
+  "skill_level": "intermediate",
+  "seasons": [
+    "all_seasons"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 120,
+  "yarn_weight_category": "aran",
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 600,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": 5,
+  "tool_size_max_mm": 5,
+  "preferred_fibers": [
+    "merino_wool"
+  ],
+  "only_100_percent_selected_fiber": false,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": false,
+  "sensitive_skin": false,
+  "reference_yarn": null
+}
+
+***
+
+YM-0683 | synthetic_ai
+
+I have PLN 40 to spend. I have a pattern for slippers that I want to knit for year-round use. It has to be entirely made of wool. No doubling up; I want to use just one strand. I would like it to hold its shape after washing. My skin reacts badly to scratchy yarn. It must be machine washable. I’d like to buy 2 skeins, each weighing 100 g. Please don’t suggest anything containing polyamide or acrylic.
+
+Expected parameters:
+{
+  "project_type": "slippers",
+  "technique": "knitting",
+  "skill_level": null,
+  "seasons": [
+    "all_seasons"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 40,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 200,
+  "skein_count_min": 2,
+  "skein_count_max": 2,
+  "skein_weight_g": 100,
+  "strands_held_together": 1,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "wool"
+  ],
+  "only_100_percent_selected_fiber": true,
+  "excluded_fibers": [
+    "polyamide",
+    "acrylic"
+  ],
+  "vegan_required": null,
+  "machine_washable_required": true,
+  "sensitive_skin": true,
+  "reference_yarn": null
+}
+
+Notes: Total yarn weight calculated from the stated number and weight of skeins.
+
+***
+
+YM-0698 | synthetic_ai
+
+For my next project I’d like to crochet a table runner for summer. I don’t want the finished piece to feel too heavy. I have PLN 100 to spend. A blend of cotton and linen would be ideal. I want to work with one strand of yarn. I’m planning to use a 4.5 mm hook.
+
+Expected parameters:
+{
+  "project_type": "table_runner",
+  "technique": "crochet",
+  "skill_level": null,
+  "seasons": [
+    "summer"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 100,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": 4.5,
+  "tool_size_max_mm": 4.5,
+  "preferred_fibers": [
+    "cotton",
+    "linen"
+  ],
+  "only_100_percent_selected_fiber": false,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+Notes: The named fibres are explicitly requested as a blend, not merely alternative single fibres.
+
+***
+
+YM-0720 | synthetic_ai
+
+My next knitting project is a sweater for myself to wear in winter. I need yarn with roughly 160m/100g. I’ll be using a single strand.
+
+Expected parameters:
+{
+  "project_type": "sweater",
+  "technique": "knitting",
+  "skill_level": null,
+  "seasons": [
+    "winter"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": null,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 160,
+  "yardage_max_m_per_100g": 160,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": null,
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0724 | synthetic_ai
+
+For my next project I’d like to knit a poncho to wear in winter. I want a cosy result without too much weight. I can’t stand yarn that feels prickly. I’ll be using a single strand. I don’t want to have to hand wash it. I am looking for yarn that contains acrylic. I’m happy to use anything suitable for 3.5–4.5 mm needles. I expect to use about 16 balls of yarn. I would like something between 230 and 270 metres per 100 g. I have PLN 180 to spend.
+
+Expected parameters:
+{
+  "project_type": "poncho",
+  "technique": "knitting",
+  "skill_level": null,
+  "seasons": [
+    "winter"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 180,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 230,
+  "yardage_max_m_per_100g": 270,
+  "total_yarn_weight_g": null,
+  "skein_count_min": 16,
+  "skein_count_max": 16,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": 3.5,
+  "tool_size_max_mm": 4.5,
+  "preferred_fibers": [
+    "acrylic"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": true,
+  "sensitive_skin": true,
+  "reference_yarn": null
+}
+
+***
+
+YM-0727 | synthetic_ai
+
+I need some yarn to knit a skirt as a gift for use during spring. No viscose, please. I would prefer a needles size between 4 and 5 mm. My skin is not particularly sensitive. I’m estimating 450 g for the whole thing. Something that feels cool against the skin would be nice. Ideally the yarn would cost me 75 zloty to 150 zł in total. I’m an intermediate knitter. Linen would be my first choice. I’m looking for around 160 metres per 100 grams. I’ll be using a single strand.
+
+Expected parameters:
+{
+  "project_type": "skirt",
+  "technique": "knitting",
+  "skill_level": "intermediate",
+  "seasons": [
+    "spring"
+  ],
+  "budget_min_pln": 75,
+  "budget_target_pln": null,
+  "budget_max_pln": 150,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 160,
+  "yardage_max_m_per_100g": 160,
+  "total_yarn_weight_g": 450,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": 4,
+  "tool_size_max_mm": 5,
+  "preferred_fibers": [
+    "linen"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": [
+    "viscose"
+  ],
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": false,
+  "reference_yarn": null
+}
+
+***
+
+YM-0739 | synthetic_ai
+
+I have a pattern for a hat that I want to knit for summer. It must be machine washable. I’d like to use 2 strands, not just one. The pattern calls for 150 g.
+
+Expected parameters:
+{
+  "project_type": "hat",
+  "technique": "knitting",
+  "skill_level": null,
+  "seasons": [
+    "summer"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": null,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 150,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 2,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": null,
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": true,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0753 | synthetic_ai
+
+I’m planning to crochet a sweater for my mum for use during autumn. The label should say approximately 320 m per 100 g. I don’t want to have to hand wash it. I’d rather avoid acrylic. I’m looking for yarn that will keep its shape. No doubling up; I want to use just one strand. Ideally the yarn would cost me 240 PLN to 300 PLN in total. I’m estimating 500 grammes for the whole thing. I consider myself an experienced crocheter.
+
+Expected parameters:
+{
+  "project_type": "sweater",
+  "technique": "crochet",
+  "skill_level": "advanced",
+  "seasons": [
+    "autumn"
+  ],
+  "budget_min_pln": 240,
+  "budget_target_pln": null,
+  "budget_max_pln": 300,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 320,
+  "yardage_max_m_per_100g": 320,
+  "total_yarn_weight_g": 500,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": null,
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": [
+    "acrylic"
+  ],
+  "vegan_required": null,
+  "machine_washable_required": true,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0760 | synthetic_ai
+
+Looking for yarn for knitted leg warmers for winter. I have a lot of experience with knitting. It needs to be suitable for someone with sensitive skin. I need yarn with roughly 900m/100g. I think I’ll need around 200g of yarn. The pattern is worked using 4 strands at once. Please don’t suggest anything containing bamboo. It has to be entirely made of merino wool.
+
+Expected parameters:
+{
+  "project_type": "leg_warmers",
+  "technique": "knitting",
+  "skill_level": "advanced",
+  "seasons": [
+    "winter"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": null,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 900,
+  "yardage_max_m_per_100g": 900,
+  "total_yarn_weight_g": 200,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 4,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "merino_wool"
+  ],
+  "only_100_percent_selected_fiber": true,
+  "excluded_fibers": [
+    "bamboo"
+  ],
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": true,
+  "reference_yarn": null
+}
+
+***
+
+YM-0764 | synthetic_ai
+
+Hey, I need some yarn to knit leg warmers for my mum. I’m open to merino wool or polyamide or a mixture of those. Silk or mohair is not an option for me. I have set aside 100 zł just for the yarn. I need roughly 250 grams in total. 4 mm needles are what I have. I’m happy to work with difficult yarns and techniques. I want to work with one strand of yarn. Not sure what to buy.
+
+Expected parameters:
+{
+  "project_type": "leg_warmers",
+  "technique": "knitting",
+  "skill_level": "advanced",
+  "seasons": null,
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 100,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 250,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": 4,
+  "tool_size_max_mm": 4,
+  "preferred_fibers": [
+    "merino_wool",
+    "polyamide"
+  ],
+  "only_100_percent_selected_fiber": false,
+  "excluded_fibers": [
+    "silk",
+    "mohair"
+  ],
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0765 | synthetic_ai
+
+I have set aside 250 PLN just for the yarn. For my next project I’d like to crochet a dress for my mum. I would prefer linen or viscose, but a blend is fine. Bamboo or merino wool is not an option for me. I’m after something in lace weight. 5 mm is the hook size I’m using. I only know the basic stitches. I’d like to use 4 strands, not just one. I’m after a fabric with a nice drape. This is meant for use during spring.
+
+Expected parameters:
+{
+  "project_type": "dress",
+  "technique": "crochet",
+  "skill_level": "beginner",
+  "seasons": [
+    "spring"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 250,
+  "yarn_weight_category": "lace",
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 4,
+  "tool_size_min_mm": 5,
+  "tool_size_max_mm": 5,
+  "preferred_fibers": [
+    "linen",
+    "viscose"
+  ],
+  "only_100_percent_selected_fiber": false,
+  "excluded_fibers": [
+    "bamboo",
+    "merino_wool"
+  ],
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0783 | synthetic_ai
+
+I’ve decided to crochet a baby cardigan for my mum for spring. I would prefer cotton or acrylic, but a blend is fine. No wool, please. I have set aside PLN 150 just for the yarn. I need roughly 100g in total. I’m after something in fingering weight. I’m happy to use anything suitable for 1.75–2.75 mm hook. It must be machine washable. I want to work with one strand of yarn.
+
+Expected parameters:
+{
+  "project_type": "cardigan",
+  "technique": "crochet",
+  "skill_level": null,
+  "seasons": [
+    "spring"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 150,
+  "yarn_weight_category": "fingering",
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 100,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": 1.75,
+  "tool_size_max_mm": 2.75,
+  "preferred_fibers": [
+    "cotton",
+    "acrylic"
+  ],
+  "only_100_percent_selected_fiber": false,
+  "excluded_fibers": [
+    "wool"
+  ],
+  "vegan_required": null,
+  "machine_washable_required": true,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0787 | synthetic_ai
+
+I have a pattern for a beach cover-up that I want to knit for use during summer. I’d prefer cotton, although a blend is fine. I’m after something in fingering weight. I have 150 zloty to spend. I need to be able to put it in the washing machine. I’d like to use 4 strands, not just one. I’m an advanced knitter. I’d like to buy 4 skeins, each weighing 100 g. I don’t want the finished piece to feel too heavy. The pattern uses 4 mm needles.
+
+Expected parameters:
+{
+  "project_type": "beach_cover_up",
+  "technique": "knitting",
+  "skill_level": "advanced",
+  "seasons": [
+    "summer"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 150,
+  "yarn_weight_category": "fingering",
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 400,
+  "skein_count_min": 4,
+  "skein_count_max": 4,
+  "skein_weight_g": 100,
+  "strands_held_together": 4,
+  "tool_size_min_mm": 4,
+  "tool_size_max_mm": 4,
+  "preferred_fibers": [
+    "cotton"
+  ],
+  "only_100_percent_selected_fiber": false,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": true,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+Notes: Total yarn weight calculated from the stated number and weight of skeins.
+
+***
+
+YM-0797 | synthetic_ai
+
+I’ve decided to knit a poncho as a gift for use during winter. I would prefer a needles size between 2.75 and 3.75 mm. No animal fibres, please. I’m open to cotton or bamboo or a mixture of those. I want to work with one strand of yarn. I think I’ll need around 400 grams of yarn.
+
+Expected parameters:
+{
+  "project_type": "poncho",
+  "technique": "knitting",
+  "skill_level": null,
+  "seasons": [
+    "winter"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": null,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 400,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": 2.75,
+  "tool_size_max_mm": 3.75,
+  "preferred_fibers": [
+    "cotton",
+    "bamboo"
+  ],
+  "only_100_percent_selected_fiber": false,
+  "excluded_fibers": null,
+  "vegan_required": true,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0831 | synthetic_ai
+
+I’m hoping to crochet a pair of gloves for my partner. I’m estimating 50 g for the whole thing. The yardage should be about 220 meters per 50 grams. It’s intended for use during autumn.
+
+Expected parameters:
+{
+  "project_type": "gloves",
+  "technique": "crochet",
+  "skill_level": null,
+  "seasons": [
+    "autumn"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": null,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 440,
+  "yardage_max_m_per_100g": 440,
+  "total_yarn_weight_g": 50,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": null,
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0832 | synthetic_ai
+
+For my next project I’d like to knit a cushion cover as a gift. Ideally something containing cotton or linen. No nylon, please. I have 150 PLN to spend. The pattern calls for 300 grams. I would like something between 230 and 270 metres per 100 g. I’ve made several projects already. It must be machine washable. I’d like a nice balance of softness and durability.
+
+Expected parameters:
+{
+  "project_type": "cushion_cover",
+  "technique": "knitting",
+  "skill_level": "intermediate",
+  "seasons": null,
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 150,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 230,
+  "yardage_max_m_per_100g": 270,
+  "total_yarn_weight_g": 300,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "cotton",
+    "linen"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": [
+    "polyamide"
+  ],
+  "vegan_required": null,
+  "machine_washable_required": true,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0834 | synthetic_ai
+
+I’m hoping to crochet a bucket hat for my partner. I really like linen, so that would be ideal. I can’t wear anything with merino wool or silk in it. I’d like to keep the total cost under 30 PLN. This is meant to wear in summer.
+
+Expected parameters:
+{
+  "project_type": "hat",
+  "technique": "crochet",
+  "skill_level": null,
+  "seasons": [
+    "summer"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 30,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "linen"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": [
+    "merino_wool",
+    "silk"
+  ],
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0855 | synthetic_ai
+
+Any ideas? I need some yarn to knitt a cushion cover for year-round use. My skin is not particularly sensitive. I already own 4.5mm needles. I have a lot of experience with knitting. I would rather spend about PLN 30, but I could go up to 40 zloty. It needs to survive regular machine washing. The pattern recommends aran yarn. I’d like to buy 2 skeins, each weighing 100 g.
+
+Expected parameters:
+{
+  "project_type": "cushion_cover",
+  "technique": "knitting",
+  "skill_level": "advanced",
+  "seasons": [
+    "all_seasons"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": 30,
+  "budget_max_pln": 40,
+  "yarn_weight_category": "aran",
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 200,
+  "skein_count_min": 2,
+  "skein_count_max": 2,
+  "skein_weight_g": 100,
+  "strands_held_together": null,
+  "tool_size_min_mm": 4.5,
+  "tool_size_max_mm": 4.5,
+  "preferred_fibers": null,
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": true,
+  "sensitive_skin": false,
+  "reference_yarn": null
+}
+
+Notes: Total yarn weight calculated from the stated number and weight of skeins.
+
+***
+
+YM-0860 | synthetic_ai
+
+I want to crochet a baby cardigan for my partner for use during autumn. My minimum budget is 90 zloty and the maximum is 150 zloty. I’m planning to use a 5.5 mm hook. I’m looking for yarn that will keep its shape. It looks like I’ll need 2 x 100g balls. Preferably bamboo. I only know the basic stitches. No animal fibres, please.
+
+Expected parameters:
+{
+  "project_type": "cardigan",
+  "technique": "crochet",
+  "skill_level": "beginner",
+  "seasons": [
+    "autumn"
+  ],
+  "budget_min_pln": 90,
+  "budget_target_pln": null,
+  "budget_max_pln": 150,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 200,
+  "skein_count_min": 2,
+  "skein_count_max": 2,
+  "skein_weight_g": 100,
+  "strands_held_together": null,
+  "tool_size_min_mm": 5.5,
+  "tool_size_max_mm": 5.5,
+  "preferred_fibers": [
+    "bamboo"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": true,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+Notes: Total yarn weight calculated from the stated number and weight of skeins.
+
+***
+
+YM-0873 | synthetic_ai
+
+For my next project I’d like to knit leg warmers for my mum for use during autumn. I consider myself an experienced knitter. I’ve been considering cotton or acrylic. I’m after something in DK weight. The pattern calls for 250 g. I’m looking for yarn that will keep its shape. I have set aside 80 zł just for the yarn.
+
+Expected parameters:
+{
+  "project_type": "leg_warmers",
+  "technique": "knitting",
+  "skill_level": "advanced",
+  "seasons": [
+    "autumn"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 80,
+  "yarn_weight_category": "DK",
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 250,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "cotton",
+    "acrylic"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0881 | synthetic_ai
+
+I’ve decided to crochet a table runner for my mum for summer. Only pure cotton, please. I’m trying not to go over 40 PLN. I need roughly 150g in total. The pattern recommends DK yarn. I already own a 3.5mm hook. I’d prefer something that can be machine washed. No doubling up; I want to use just one strand.
+
+Expected parameters:
+{
+  "project_type": "table_runner",
+  "technique": "crochet",
+  "skill_level": null,
+  "seasons": [
+    "summer"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 40,
+  "yarn_weight_category": "DK",
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 150,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": 3.5,
+  "tool_size_max_mm": 3.5,
+  "preferred_fibers": [
+    "cotton"
+  ],
+  "only_100_percent_selected_fiber": true,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": true,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0888 | synthetic_ai
+
+I would like to knit a cushion cover for my mum for year-round use. I expect to use about 2 balls of yarn. The yardage should be about 80 meters per 50 grams.
+
+Expected parameters:
+{
+  "project_type": "cushion_cover",
+  "technique": "knitting",
+  "skill_level": null,
+  "seasons": [
+    "all_seasons"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": null,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 160,
+  "yardage_max_m_per_100g": 160,
+  "total_yarn_weight_g": null,
+  "skein_count_min": 2,
+  "skein_count_max": 2,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": null,
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0893 | synthetic_ai
+
+My next crocheting project is a bag for my mum for spring. A blend of cotton and linen would be ideal. No more than 120 PLN for the whole project. I’m estimating 500 grams for the whole thing. I’d prefer DK yarn, about 240 m per 100 g. I would prefer a hook size between 3.5 and 4.5 mm. This will be my first crocheting project. Hand washing is fine with me. I’ll be using a single strand. I don’t want synthetic fibres.
+
+Expected parameters:
+{
+  "project_type": "bag",
+  "technique": "crochet",
+  "skill_level": "beginner",
+  "seasons": [
+    "spring"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 120,
+  "yarn_weight_category": "DK",
+  "yardage_min_m_per_100g": 240,
+  "yardage_max_m_per_100g": 240,
+  "total_yarn_weight_g": 500,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": 3.5,
+  "tool_size_max_mm": 4.5,
+  "preferred_fibers": [
+    "cotton",
+    "linen"
+  ],
+  "only_100_percent_selected_fiber": false,
+  "excluded_fibers": [
+    "synthetic_fibers"
+  ],
+  "vegan_required": null,
+  "machine_washable_required": false,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+Notes: The named fibres are explicitly requested as a blend, not merely alternative single fibres.
+
+***
+
+YM-0896 | synthetic_ai
+
+Could you help me find yarn for a crocheted hat? I am looking for yarn that contains alpaca. No more than 60 zł for the whole project. I think I’ll need around 150g of yarn. I’m after something in fingering weight. I’m planning to use a 5.25 mm hook. My skin reacts badly to scratchy yarn. I’d prefer something that can be machine washed. I’ll be working with four strands held together. I’m fine with animal fibres. I’d like something warm and comfortable. This is meant to wear in autumn.
+
+Expected parameters:
+{
+  "project_type": "hat",
+  "technique": "crochet",
+  "skill_level": null,
+  "seasons": [
+    "autumn"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 60,
+  "yarn_weight_category": "fingering",
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 150,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 4,
+  "tool_size_min_mm": 5.25,
+  "tool_size_max_mm": 5.25,
+  "preferred_fibers": [
+    "alpaca"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": false,
+  "machine_washable_required": true,
+  "sensitive_skin": true,
+  "reference_yarn": null
+}
+
+***
+
+YM-0912 | synthetic_ai
+
+Looking for yarn for knitted slippers. I’d prefer bamboo, although a blend is fine. I’d like to keep the total cost under 100 zł. I need roughly 250g in total. I’m planning to use 4.5 mm needles. This will be my first knitting project. I’m not bothered by slightly scratchy yarn. I don’t mind washing it by hand. No doubling up; I want to use just one strand. No animal fibres, please. I want a cosy result without too much weight. It’s intended for autumn.
+
+Expected parameters:
+{
+  "project_type": "slippers",
+  "technique": "knitting",
+  "skill_level": "beginner",
+  "seasons": [
+    "autumn"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 100,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 250,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": 4.5,
+  "tool_size_max_mm": 4.5,
+  "preferred_fibers": [
+    "bamboo"
+  ],
+  "only_100_percent_selected_fiber": false,
+  "excluded_fibers": null,
+  "vegan_required": true,
+  "machine_washable_required": false,
+  "sensitive_skin": false,
+  "reference_yarn": null
+}
+
+***
+
+YM-0919 | synthetic_ai
+
+I’m going to crochet a blanket for myself for year-round use. I’d describe my skill level as intermediate. I would rather spend about PLN 60, but I could go up to 150 PLN. I’d prefer chunky yarn, about 90 m per 100 g. The pattern calls for 1000 grammes. It must be machine washable. I’m happy to use anything suitable for 6–7 mm hook. I was thinking of using cotton.
+
+Expected parameters:
+{
+  "project_type": "blanket",
+  "technique": "crochet",
+  "skill_level": "intermediate",
+  "seasons": [
+    "all_seasons"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": 60,
+  "budget_max_pln": 150,
+  "yarn_weight_category": "chunky",
+  "yardage_min_m_per_100g": 90,
+  "yardage_max_m_per_100g": 90,
+  "total_yarn_weight_g": 1000,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": 6,
+  "tool_size_max_mm": 7,
+  "preferred_fibers": [
+    "cotton"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": true,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0948 | synthetic_ai
+
+knitted sweater / spring, 120-300 PLN budget, 800 grammes total, 3.5mm needles, beginner, no sensitive skin, I’m after a fabric with a nice drape, sport, prefer cotton.
+
+Expected parameters:
+{
+  "project_type": "sweater",
+  "technique": "knitting",
+  "skill_level": "beginner",
+  "seasons": [
+    "spring"
+  ],
+  "budget_min_pln": 120,
+  "budget_target_pln": null,
+  "budget_max_pln": 300,
+  "yarn_weight_category": "sport",
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 800,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": 3.5,
+  "tool_size_max_mm": 3.5,
+  "preferred_fibers": [
+    "cotton"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": false,
+  "reference_yarn": null
+}
+
+***
+
+YM-0955 | synthetic_ai
+
+I have 200 zloty to spend. I’ve decided to knit a top for my partner for spring. I am looking for yarn that contains silk. Id rather avoid cashmere. The pattern calls for 200g. Im looking for around 900 metres per 100 grams. I don’t have sensitive skin. Id prefer something that can be machine washed. The pattern is worked using 3 strands at once. I want it to feel light and breathable.
+
+Expected parameters:
+{
+  "project_type": "top",
+  "technique": "knitting",
+  "skill_level": null,
+  "seasons": [
+    "spring"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 200,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 900,
+  "yardage_max_m_per_100g": 900,
+  "total_yarn_weight_g": 200,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 3,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "silk"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": [
+    "cashmere"
+  ],
+  "vegan_required": null,
+  "machine_washable_required": true,
+  "sensitive_skin": false,
+  "reference_yarn": null
+}
+
+***
+
+YM-0965 | synthetic_ai
+
+I need some yarn to knit shorts for my partner to wear in spring. I have set aside 150 zł just for the yarn. I get itchy very easily, so the yarn needs to be soft against the skin. I’d prefer silk, although a blend is fine. The pattern recommends fingering yarn. I’m after a fabric with a nice drape. I need roughly 350 g in total. Please don’t suggest anything containing polyamide or bamboo. The pattern uses 5 mm needles. I’m fine with animal fibres.
+
+Expected parameters:
+{
+  "project_type": "shorts",
+  "technique": "knitting",
+  "skill_level": null,
+  "seasons": [
+    "spring"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 150,
+  "yarn_weight_category": "fingering",
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 350,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": null,
+  "tool_size_min_mm": 5,
+  "tool_size_max_mm": 5,
+  "preferred_fibers": [
+    "silk"
+  ],
+  "only_100_percent_selected_fiber": false,
+  "excluded_fibers": [
+    "polyamide",
+    "bamboo"
+  ],
+  "vegan_required": false,
+  "machine_washable_required": null,
+  "sensitive_skin": true,
+  "reference_yarn": null
+}
+
+***
+
+YM-0979 | synthetic_ai
+
+I’ve decided to crochet a blouse for my mum for use during autumn. I think I’ll need around 400 grams of yarn. It doesn’t need to be machine washable. I’d like something warm and comfortable. My minimum budget is 150 PLN and the maximum is 250 PLN. It has to be entirely made of polyester. The pattern recommends fingering yarn. No doubling up; I want to use just one strand.
+
+Expected parameters:
+{
+  "project_type": "blouse",
+  "technique": "crochet",
+  "skill_level": null,
+  "seasons": [
+    "autumn"
+  ],
+  "budget_min_pln": 150,
+  "budget_target_pln": null,
+  "budget_max_pln": 250,
+  "yarn_weight_category": "fingering",
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": 400,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 1,
+  "tool_size_min_mm": null,
+  "tool_size_max_mm": null,
+  "preferred_fibers": [
+    "polyester"
+  ],
+  "only_100_percent_selected_fiber": true,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": false,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0984 | synthetic_ai
+
+Im going to knit a top as a gift to wear in spring. Ideally the yarn would cost me pln 30 to 60 zloty in total. The pattern uses 6.5 mm needles. I’ll be working with two strands held together.
+
+Expected parameters:
+{
+  "project_type": "top",
+  "technique": "knitting",
+  "skill_level": null,
+  "seasons": [
+    "spring"
+  ],
+  "budget_min_pln": 30,
+  "budget_target_pln": null,
+  "budget_max_pln": 60,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": null,
+  "yardage_max_m_per_100g": null,
+  "total_yarn_weight_g": null,
+  "skein_count_min": null,
+  "skein_count_max": null,
+  "skein_weight_g": null,
+  "strands_held_together": 2,
+  "tool_size_min_mm": 6.5,
+  "tool_size_max_mm": 6.5,
+  "preferred_fibers": null,
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+***
+
+YM-0987 | synthetic_ai
+
+I’m going to crochet a hat for a friend to wear in spring. I would prefer a hook size between 4.5 and 5.5 mm. I have 100 zł to spend. I really like viscose, so that would be ideal. It looks like I’ll need 4 x 50g balls. I want it to feel light and breathable. It doesn’t need to be machine washable. I’m looking for around 300 metres per 100 grams.
+
+Expected parameters:
+{
+  "project_type": "hat",
+  "technique": "crochet",
+  "skill_level": null,
+  "seasons": [
+    "spring"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 100,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 300,
+  "yardage_max_m_per_100g": 300,
+  "total_yarn_weight_g": 200,
+  "skein_count_min": 4,
+  "skein_count_max": 4,
+  "skein_weight_g": 50,
+  "strands_held_together": null,
+  "tool_size_min_mm": 4.5,
+  "tool_size_max_mm": 5.5,
+  "preferred_fibers": [
+    "viscose"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": false,
+  "sensitive_skin": null,
+  "reference_yarn": null
+}
+
+Notes: Total yarn weight calculated from the stated number and weight of skeins.
+
+***
+
+YM-0991 | synthetic_ai
+
+I want to crochet shorts for myself to wear in spring. Ideally something containing cotton or acrylic. I’m trying not to go over PLN 150. I’d like to buy 3 skeins, each weighing 100 g. The yardage should be about 200 meters per 50 grams. I’m planning to use a 4.25 mm hook. I consider myself an experienced crocheter. I’m not bothered by slightly scratchy yarn. I don’t want the finished piece to feel too heavy.
+
+Expected parameters:
+{
+  "project_type": "shorts",
+  "technique": "crochet",
+  "skill_level": "advanced",
+  "seasons": [
+    "spring"
+  ],
+  "budget_min_pln": null,
+  "budget_target_pln": null,
+  "budget_max_pln": 150,
+  "yarn_weight_category": null,
+  "yardage_min_m_per_100g": 400,
+  "yardage_max_m_per_100g": 400,
+  "total_yarn_weight_g": 300,
+  "skein_count_min": 3,
+  "skein_count_max": 3,
+  "skein_weight_g": 100,
+  "strands_held_together": null,
+  "tool_size_min_mm": 4.25,
+  "tool_size_max_mm": 4.25,
+  "preferred_fibers": [
+    "cotton",
+    "acrylic"
+  ],
+  "only_100_percent_selected_fiber": null,
+  "excluded_fibers": null,
+  "vegan_required": null,
+  "machine_washable_required": null,
+  "sensitive_skin": false,
+  "reference_yarn": null
+}
+
+Notes: Total yarn weight calculated from the stated number and weight of skeins.
