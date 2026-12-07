@@ -37,3 +37,6 @@ venv.bak/
 .ruff_cache/
 .coverage
 htmlcov/
+
+# Local SQLite database (rebuilt by database/init_db.py)
+database/yarn.db
