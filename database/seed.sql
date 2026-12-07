@@ -42,7 +42,7 @@ INSERT INTO fiber (id, name, vegan, sensitive_skin) VALUES
     (11, 'acrylic',      1, 1),
     (12, 'polyester',    1, 1),
     (13, 'nylon',        1, 1),
-    (14, 'yak',        0, 1);
+    (14, 'yak',          0, 1);
 
 INSERT INTO season_fiber (id_season, id_fiber) VALUES
     -- spring
@@ -61,7 +61,22 @@ INSERT INTO project_type (id, name) VALUES
     (4, 'socks'),
     (5, 'hat'),
     (6, 'scarf'),
-    (7, 'gloves');
+    (7, 'gloves'),
+    (8,  'cardigan'),
+    (9,  'skirt'),
+    (10, 'dress'),
+    (11, 'blanket'),
+    (12, 'shawl'),
+    (13, 'bag'),
+    (14, 'poncho'),
+    (15, 'vest'),
+    (16, 'headband'),
+    (17, 'shorts'),
+    (18, 'slippers'),
+    (19, 'leg_warmers'),
+    (20, 'cushion_cover'),
+    (21, 'table_runner'),
+    (22, 'beach_cover_up');
 
 INSERT INTO skill_level (id, level) VALUES
     (1, 'beginner'),
