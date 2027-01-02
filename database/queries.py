@@ -34,6 +34,12 @@ def get_yarn_weights():
         rows = conn.execute("SELECT * FROM yarn_weight").fetchall()
         return [dict(row) for row in rows]
 
+def get_techniques():
+    with sqlite3.connect(DB_PATH) as conn:
+        conn.row_factory = sqlite3.Row
+        rows = conn.execute("SELECT * FROM technique").fetchall()
+        return [dict(row) for row in rows]
+
 def get_tool_sizes():
     with sqlite3.connect(DB_PATH) as conn:
         conn.row_factory = sqlite3.Row
@@ -43,4 +49,39 @@ def get_tool_sizes():
             FROM technique_weight
             JOIN technique ON technique_weight.id_technique = technique.id
         """).fetchall()
+        return [dict(row) for row in rows]
+
+def get_fibers():
+    with sqlite3.connect(DB_PATH) as conn:
+        conn.row_factory = sqlite3.Row
+        rows = conn.execute("SELECT * FROM fiber").fetchall()
+        return [dict(row) for row in rows]
+
+def get_seasons():
+    with sqlite3.connect(DB_PATH) as conn:
+        conn.row_factory = sqlite3.Row
+        rows = conn.execute("SELECT * FROM season").fetchall()
+        return [dict(row) for row in rows]
+
+def get_season_fibers():
+    with sqlite3.connect(DB_PATH) as conn:
+        conn.row_factory = sqlite3.Row
+        rows = conn.execute("""
+            SELECT fiber.name AS fiber, season.name AS season
+            FROM season_fiber
+            JOIN fiber ON season_fiber.id_fiber = fiber.id
+            JOIN season ON season_fiber.id_season = season.id
+        """).fetchall()
+        return [dict(row) for row in rows]
+
+def get_project_types():
+    with sqlite3.connect(DB_PATH) as conn:
+        conn.row_factory = sqlite3.Row
+        rows = conn.execute("SELECT * FROM project_type").fetchall()
+        return [dict(row) for row in rows]
+
+def get_skill_levels():
+    with sqlite3.connect(DB_PATH) as conn:
+        conn.row_factory = sqlite3.Row
+        rows = conn.execute("SELECT * FROM skill_level").fetchall()
         return [dict(row) for row in rows]
